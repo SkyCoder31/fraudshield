@@ -232,33 +232,6 @@ curl -X POST "http://localhost:8000/predict" \
 }
 ```
 
----
-
-## 📂 Project Structure
-
-```
-fraud-detection-platform/
-├── app.py                  # FastAPI application for model serving
-├── producer.py             # Transaction simulator (Kafka Producer)
-├── spark_stream.py         # Spark Structured Streaming job
-├── train_model.py          # XGBoost model training script
-├── fraud_model.pkl         # Serialized trained model (generated)
-├── requirements.txt        # Python dependencies
-├── Dockerfile              # Container definition for API
-├── docker-compose.yml      # Infrastructure orchestration
-├── data/
-│   ├── bronze/            # Raw Kafka events (Delta format)
-│   ├── silver/            # Cleaned transactions (Delta format)
-│   └── gold/              # Feature-engineered data (Delta format)
-├── notebooks/
-│   └── exploratory.ipynb  # Data analysis and model experiments
-└── tests/
-    ├── test_api.py        # API integration tests
-    └── test_model.py      # Model performance tests
-```
-
----
-
 ## 🐳 Production Deployment
 
 ### Build Docker Image
@@ -301,7 +274,7 @@ docker push <account-id>.dkr.ecr.us-east-1.amazonaws.com/fraud-api:latest
 ## 🔗 Live Demo
 
 Access the production API:  
-**[https://fraud-detector-demo.onrender.com/docs](https://fraud-detector-demo.onrender.com/docs)**
+**[https://fraudshield-qxni.onrender.com/docs](https://fraudshield-qxni.onrender.com/docs)**
 
 > *Note: First request may take 30 seconds due to cold start on free tier.*
 
