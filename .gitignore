@@ -1,0 +1,16 @@
+# Python junk
+__pycache__/
+*.pyc
+venv/
+
+# IDE junk
+.vscode/
+.idea/
+
+# Dataset & Large Files
+# uploading the model, but keeping the raw data local
+fraud_dataset.csv
+fraud_dataset/
+
+# Docker
+.env
